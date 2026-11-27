@@ -1,0 +1,239 @@
+{
+  "site": {
+    "name": "Rooroo",
+    "tagline": "One stop solution for all your pet care needs and supplies.",
+    "whatsapp": "917733033355",
+    "phoneDisplay": "+91 77330 33355",
+    "address": "",
+    "hours": "",
+    "email": "",
+    "logo": "assets/logo/logo.png",
+    "announcement": "Free delivery and best deals on pet supplies.",
+    "theme": {
+      "bg": "#fbf6ec",
+      "ink": "#26231e",
+      "button": "#2f6b4f",
+      "accent": "#ec8a3c"
+    },
+    "hero": {
+      "text": "Food, treats and supplements for dogs and cats, delivered to your door. Order on WhatsApp.",
+      "images": ["assets/hero/hero.jpg", "assets/hero/hero1.jpg", "assets/hero/hero2.jpg"],
+      "primaryButton": "Shop now",
+      "secondaryButton": "Contact us",
+      "chips": [
+        "Free delivery",
+        "Trusted brands",
+        "Order on WhatsApp"
+      ]
+    },
+    "home": {
+      "popularTitle": "Popular products",
+      "popularText": "Food, treats and supplements for dogs and cats.",
+      "popularCount": 3,
+      "band": {
+        "title": "Not sure what to pick?",
+        "text": "Tell us your pet’s age and breed. We will suggest the right food and pack size.",
+        "button": "Ask on WhatsApp",
+        "message": "Hello, I need help choosing for my pet."
+      }
+    },
+    "shop": {
+      "title": "Shop",
+      "text": "Browse by category, then order on WhatsApp."
+    },
+    "product": {
+      "delivery": "Free, ask on WhatsApp",
+      "orderButton": "Order on WhatsApp",
+      "detailsButton": "View details",
+      "orderMessage": "Hello, I would like to order:"
+    },
+    "contact": {
+      "title": "Contact us",
+      "text": "We reply on WhatsApp as soon as we can.",
+      "whatsappTitle": "Order on WhatsApp",
+      "whatsappText": "Send us the product name and quantity. We will confirm price and delivery.",
+      "whatsappButton": "Open WhatsApp",
+      "whatsappMessage": "Hello, I would like to place an order.",
+      "formTitle": "Send an enquiry",
+      "formButton": "Send on WhatsApp",
+      "faq": [
+        {
+          "q": "How do I order?",
+          "a": "Message us on WhatsApp with the product name and quantity. We confirm the price and share a payment link."
+        },
+        {
+          "q": "Do you offer free delivery?",
+          "a": "Yes, free delivery is available. Ask us on WhatsApp for details for your area."
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Chipchops Fish on Stick Dog Treat",
+      "size": "70 g",
+      "category": "Dog Treats",
+      "price": 200,
+      "mrp": 225,
+      "desc": "A fish-based chew stick for snacks and rewards. Suitable for all dog breeds and easy to digest.",
+      "image": "assets/products/chipchops-fish-stick.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/699392674_1551860786403331_2590136112845079936_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=104&ccb=1-7&_nc_sid=657aed&_nc_ohc=NndSk2nFQNEQ7kNvwGruPqK&_nc_oc=AdqMEVmarzfYnv_SW0NNQGti8mqgDkGadct9Qmw9Bj91cXhYMDsmNNTMo5-qhF66KOU&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=PBscvWOFjBMRKXP9wfjefg&_nc_ss=7f30f&oh=00_AQQimvOiirrGcw5rfbqJdNY6aeMasA7AEBZjJm1mIPemLw&oe=6B0C80DC"
+    },
+    {
+      "id": 2,
+      "name": "Chipchops Diced Chicken Dog Treat",
+      "size": "70 g",
+      "category": "Dog Treats",
+      "price": 215,
+      "mrp": null,
+      "desc": "Single-ingredient chicken treat. Break into small pieces for training and feed in moderation between meals.",
+      "image": "assets/products/chipchops-diced-chicken.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/704672165_1484946539789906_3984961784366749065_n.jpg?stp=c0.131.600.600a_dst-jpg_p600x600_tt6&_nc_cat=107&ccb=1-7&_nc_sid=657aed&_nc_ohc=4lKa01FuuCEQ7kNvwEAxjZF&_nc_oc=Ado9Ctg6iGIUufXOFg3odTqMhONDDs3WsU54AD2BuZY-8c260cu9Qa58WzgUSUYobeU&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=rpMHghF5z2VqEfgCVAQnxQ&_nc_ss=7f30f&oh=00_AQS0kilnmmhU5y2DVWM7l3o1Lw6AYZaTm4Ik8UzAvWJhyA&oe=6B0C7FAC"
+    },
+    {
+      "id": 3,
+      "name": "Pedigree Puppy Chicken & Milk",
+      "size": "2.8 kg",
+      "category": "Dog Food",
+      "price": null,
+      "mrp": null,
+      "desc": "Dry food for growing puppies with chicken, vegetables and milk. Supports skin, coat, bones and immunity.",
+      "image": "assets/products/pedigree-puppy-2-8kg.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/709092320_1666021734518591_5853338574579789164_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=110&ccb=1-7&_nc_sid=657aed&_nc_ohc=GL7Ak444cSIQ7kNvwFdbDdi&_nc_oc=AdoxiLeg9DMnpHY1tA4J5P4LAofUdlX0GkMHm4PeO2TDDt_3WppGJP4dnliESb7iRXE&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=_DvpBIdpREcpSS61YaJOxA&_nc_ss=7f30f&oh=00_AQSGMvqJJJHk1iDGNIgDMph_vrxHIbfFEValv0tn0CJKjw&oe=6B0C6844"
+    },
+    {
+      "id": 4,
+      "name": "Petstar Chunky Chicken Gravy for Puppy",
+      "size": "Pouch",
+      "category": "Dog Food",
+      "price": 300,
+      "mrp": null,
+      "tag": "Buy 5, get 1 free",
+      "desc": "Chicken gravy meal for puppies aged 2 to 12 months. Offer: buy 5 or more and get 1 free.",
+      "image": "assets/products/petstar-gravy-puppy.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/697613094_2196079757825412_2488670094639636354_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=101&ccb=1-7&_nc_sid=657aed&_nc_ohc=jJKBhsINVqQQ7kNvwHx8ZJm&_nc_oc=Adpodf9JiGO7Yd2E6UJJ_jW_ZudQPA3047bXqYUiLE2pHmCwwHeHDnkqLHxw3ysUXvE&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=fXwiQStOjE5WKAZj9sYJnA&_nc_ss=7f30f&oh=00_AQQtBjVem8gpi80aPzhfWvIjn1kgVU__mzO_3N6xU0ESfw&oe=6B0C665A"
+    },
+    {
+      "id": 5,
+      "name": "Drools Kitten Dry Food, Ocean Fish",
+      "size": "1.2 kg",
+      "category": "Cat Food",
+      "price": null,
+      "mrp": null,
+      "desc": "Ocean fish kitten food with chicken meal, fish oil, vitamins and prebiotics for healthy growth.",
+      "image": "assets/products/drools-kitten-1-2kg.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/722635985_27230269903323360_7521544580696024175_n.jpg?stp=c0.0.500.500a_dst-jpg_tt6&_nc_cat=109&ccb=1-7&_nc_sid=657aed&_nc_ohc=jvZOo3BrV4YQ7kNvwHz87yk&_nc_oc=Adq_YPbUSfk9Ot9zU67jbzfC7tAasU6rB5nnCYzFVz3p3oxb_4MJ8VAISFEHMnBYF_c&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=PDzXrILvaUFXvcfbiSJeXQ&_nc_ss=7f30f&oh=00_AQRQKfj7NhYawDqU3GTjLIgXFAOa8k7bzWRkkvHzjb-AXg&oe=6B0C92CF"
+    },
+    {
+      "id": 6,
+      "name": "Absolute Pet Probiotic Chews (vegan, gluten free)",
+      "size": "",
+      "category": "Supplements",
+      "price": 630,
+      "mrp": 699,
+      "desc": "A blend of 14 probiotics, prebiotics and digestive enzymes with pumpkin, papaya and ginger to support gut health.",
+      "image": "assets/products/absolute-pet-probiotic.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/771454789_4155855111371894_3316282107139886325_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=106&ccb=1-7&_nc_sid=657aed&_nc_ohc=00rSP5i-QXwQ7kNvwHaAchr&_nc_oc=AdrpHX3OeqXV7Z3-X6S4LfC70un03sNYGPbDb1L0L4h6MBE6iasnnAq18VJYXvbTLjw&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=wA9RbOCqmnL5ZbV4IhRljg&_nc_ss=7f30f&oh=00_AQTnAnTU1bLgH45QX3rlNYCxxnBYP4vKAU10JdZzAB7QjA&oe=6B0C8BCC"
+    },
+    {
+      "id": 7,
+      "name": "Chipchops Chicken and Cod Fish Sandwich",
+      "size": "",
+      "category": "Dog Treats",
+      "price": 200,
+      "mrp": 225,
+      "desc": "Crunchy dog treat made with real chicken and cod fish. Good as a snack or a reward for all breeds. Protein 45%.",
+      "image": "assets/products/chipchops-chicken-cod-sandwich.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/771546007_1751110532699125_1679575154489253918_n.jpg?stp=c0.233.600.600a_dst-jpg_p600x600_tt6&_nc_cat=104&ccb=1-7&_nc_sid=657aed&_nc_ohc=npDq2IFPHlUQ7kNvwHFEcVQ&_nc_oc=Adq4Rq7iUlaFgJozkvlqndaQfcy7cFHxtlOIqOyN-p6viuZmMOUc05xKCgdwoaA5iHw&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=j7Aq4agbf1vcBJZlAelcYQ&_nc_ss=7f30f&oh=00_AQRI7DmEFG6IXWlQ_9_D6Co_tMGFrSOyZQ-pUrtdQlZC6Q&oe=6B0DC5E7"
+    },
+    {
+      "id": 8,
+      "name": "Chipchops Lamb Cubes",
+      "size": "",
+      "category": "Dog Treats",
+      "price": 200,
+      "mrp": 225,
+      "desc": "Lamb treat cubes made with real lamb. A tasty, easy-to-digest snack or reward for all dog breeds.",
+      "image": "assets/products/chipchops-lamb-cubes.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/769395267_4273972459579478_7647599803491707520_n.jpg?stp=c0.233.600.600a_dst-jpg_p600x600_tt6&_nc_cat=106&ccb=1-7&_nc_sid=657aed&_nc_ohc=rY2UxBp1ZbEQ7kNvwFETauf&_nc_oc=AdoKCVf-jmi9pFOI5ER7mwXJKmZrRMiulCzCFALW28MvEqigcYGiIUw4Z7AA22ehuUk&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=Ss82zIHqUwqvnZVhYigoVw&_nc_ss=7f30f&oh=00_AQSvV0CK_oY615tw-bP6VaJh1czk2LZ3gnAcdiRgmVqXqA&oe=6B0DCEB1"
+    },
+    {
+      "id": 9,
+      "name": "Chipchops Chicken and Cod Fish Roll",
+      "size": "",
+      "category": "Dog Treats",
+      "price": 200,
+      "mrp": 225,
+      "desc": "Crunchy dog treat made with real chicken and cod fish. Good as a snack or a reward for all breeds. Protein 45%.",
+      "image": "assets/products/chipchops-chicken-cod-roll.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/771617675_1620110933116960_1304608412202820902_n.jpg?stp=c0.233.600.600a_dst-jpg_p600x600_tt6&_nc_cat=111&ccb=1-7&_nc_sid=657aed&_nc_ohc=IThY9kKnkdgQ7kNvwGHBA-G&_nc_oc=AdpE9tJndZEV44LJvnA4eCS8cAJT80D-8tlwrGq75ops-FeY_gvOfiiAhjL6_pCSKBc&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=09oM8BMzAhajU2RkVgPeVA&_nc_ss=7f30f&oh=00_AQSyUzZR1JgbvImuGlsRFx-_mZs3C0MMpRfo9lP0x18Vfw&oe=6B0DB4AD"
+    },
+    {
+      "id": 10,
+      "name": "Pedigree Adult Chicken & Vegetables",
+      "size": "5.5 kg",
+      "category": "Dog Food",
+      "price": null,
+      "mrp": null,
+      "desc": "Dry food for adult dogs with chicken, cereals and vegetables. Supports healthy skin and coat, muscles, digestion, bones and teeth.",
+      "image": "assets/products/pedigree-adult-5-5kg.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/704696209_957533203814923_7442629546300106007_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=107&ccb=1-7&_nc_sid=657aed&_nc_ohc=NpY5c8blKn8Q7kNvwGtFkZU&_nc_oc=AdpJF1C4YtU9eqOSZP1pMyifTGaTWW03_MLFUj4jFfz97bEZDdneCdplpRS13NumJeo&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=_p2DJK9vuM8CAi7Rbf2q8w&_nc_ss=7f30f&oh=00_AQTRRzKILrrF0UiOtLkqV-HKtmioxCaoKEa6k1R-JWF6XA&oe=6B0DD1A1"
+    },
+    {
+      "id": 11,
+      "name": "Pedigree Puppy Chicken & Milk",
+      "size": "20 kg",
+      "category": "Dog Food",
+      "price": null,
+      "mrp": null,
+      "desc": "Dry food for growing puppies with chicken, vegetables and milk. Supports skin, coat, bones, teeth and immunity. Value pack.",
+      "image": "assets/products/pedigree-puppy-20kg.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/709881392_2010222186273812_1646041786952367201_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=110&ccb=1-7&_nc_sid=657aed&_nc_ohc=6-ZJzmO5eCcQ7kNvwFgiYuG&_nc_oc=Adr6HEfGqob51tli7WafTUxfgeFumUMMDjK2Pz2Aq0Ga6u7rd4NstXVV5jxJ3unsZ4Q&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=xDz1dCaX_mnvDhYk7DcYkQ&_nc_ss=7f30f&oh=00_AQQIjuz82dgqMbVqn5bSpSgrfoi1mX2OgK_yozUWGi_Oaw&oe=6B0DD0C2"
+    },
+    {
+      "id": 12,
+      "name": "Avant Furst Puppy Dry Food",
+      "size": "3 × 1 kg",
+      "category": "Dog Food",
+      "price": 740,
+      "mrp": 825,
+      "desc": "Puppy dry food with real chicken and vegetables like carrots and peas, plus DHA for healthy growth. Pack of three 1 kg bags.",
+      "image": "assets/products/avant-furst-puppy-3x1kg.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/774315511_1289275103124732_2234836195349567756_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=106&ccb=1-7&_nc_sid=657aed&_nc_ohc=us1MxfBh1DUQ7kNvwFW8G94&_nc_oc=AdpjGQktzP5r-4qNvdrRLaRKjc1BDPGX3QIiNR9UHf1-MTc65TOyBNqLGtC4Uiy1un0&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=OYXkq7TCaMPQW8i6q0l90A&_nc_ss=7f30f&oh=00_AQTRVbmJL71xSoaGAECCa24krqNyBUDi96s0LKaHwlMBFw&oe=6B0DC490"
+    },
+    {
+      "id": 13,
+      "name": "Absolute Pet Skin and Coat Chews",
+      "size": "30 chews",
+      "category": "Supplements",
+      "price": null,
+      "mrp": null,
+      "desc": "Daily chews with fish oil (omega 3), collagen, biotin, zinc and vitamins A, D and E for a shiny coat and healthy skin.",
+      "image": "assets/products/absolute-pet-skin-coat.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/769301324_943546238789970_5409623923257697859_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=101&ccb=1-7&_nc_sid=657aed&_nc_ohc=jR5DVFdkyDQQ7kNvwFtsY8W&_nc_oc=Adoir1FEDlRGl-rLxsxkPFkjD6IJ2YGyyeNwTg8Qk-6Q8wdNzuGVDTQgZL3NuingkOQ&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=z2SXK5Qr5A7xFuqlz00bng&_nc_ss=7f30f&oh=00_AQQrVsZRK5oZdrvxijlWS5WO3EAg2oecPzaqqSl-Fq9XfQ&oe=6B0DDD0D"
+    },
+    {
+      "id": 14,
+      "name": "Absolute Pet Hip and Joint Chews",
+      "size": "30 chews",
+      "category": "Supplements",
+      "price": null,
+      "mrp": null,
+      "desc": "Daily chews with glucosamine, chondroitin, MSM, collagen and fish oil to support healthy joints and easy movement.",
+      "image": "assets/products/absolute-pet-hip-joint.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/770802867_4393425627636093_3082507633475883613_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=109&ccb=1-7&_nc_sid=657aed&_nc_ohc=tMacE9yVvzcQ7kNvwGOFy4q&_nc_oc=AdoNL0p-5K9inPjQPGLjNYxLim8scqqC8s5dEx4wGaYSupuWVw6pi7qkFGzMZmFaSF4&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=OhmHWPy8i6-ZoIp3FJEY5g&_nc_ss=7f30f&oh=00_AQRx0aLvVRaWp5rOVlqAMAQOTsTDvu_6T3znmB-Js9RWQQ&oe=6B0DBFBC"
+    },
+    {
+      "id": 15,
+      "name": "Absolute Pet Probiotic Chews",
+      "size": "30 chews",
+      "category": "Supplements",
+      "price": null,
+      "mrp": null,
+      "desc": "A blend of 14 probiotics, prebiotics and digestive enzymes with pumpkin, papaya and ginger for a healthy gut.",
+      "image": "assets/products/absolute-pet-probiotic-30.jpg",
+      "remote": "https://scontent.xx.fbcdn.net/v/t45.5328-9/770808824_2017932345517985_4209677463917131666_n.jpg?stp=c0.0.600.600a_dst-jpg_p600x600_tt6&_nc_cat=106&ccb=1-7&_nc_sid=657aed&_nc_ohc=JE-4RZZXPKUQ7kNvwEquz4e&_nc_oc=Adqu-72ApW0_9OEP466YZwUQXV5IgACBgFGv5rdp_wFoL7UIPycZUPoYLWiUiHtNNN8&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=d5Fjr1kQeGZdkkvWgqVnwg&_nc_ss=7f30f&oh=00_AQQ6ySRXqjRniS4WpP7h4gnkB6OTgFnff7_p-_OP_pQUVg&oe=6B0DD4B2"
+    }
+  ]
+}
